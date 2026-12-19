@@ -1,6 +1,6 @@
 # Kodsei Support
 
-Need help, found a bug, or have an idea? Email **kodebuddy.support@gmail.com**, or tap **Profile → Settings → Send feedback** in the app.
+Need help, found a bug, or have an idea? Email **kodsei.support@gmail.com**, or tap **Profile → Settings → Send feedback** in the app.
 
 ## Common questions
 
