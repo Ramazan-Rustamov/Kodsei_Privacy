@@ -1,6 +1,6 @@
 # Kodsei Privacy Policy
 
-_Effective date: October 26, 2026_
+_Effective date: December 22, 2026_
 
 Kodsei is a coding-practice app for iPhone and iPad, made by Ramazan Rustamov ("I", "me"). This policy explains what happens to your information when you use the app. The short version: **I don't collect your personal data, and the app has no ads, no analytics and no tracking.**
 
@@ -39,7 +39,7 @@ If you tap **Send feedback**, the app opens your own email app with a draft that
 
 ## Deleting your data
 
-In the app, go to **Profile → Settings → Erase all** to delete your progress on all your devices. Deleting the app removes the data stored on that device; data in your iCloud can also be managed in your device's iCloud settings. Game Center data is managed by Apple in Settings → Game Center.
+Deleting the app removes the data stored on that device. To delete the progress synced through iCloud, open Settings → [your name] → iCloud → Storage, choose Kodsei and delete its data; do this after removing the app from your devices, so they don't sync it back. Game Center data is managed by Apple in Settings → Game Center.
 
 ## Children
 
